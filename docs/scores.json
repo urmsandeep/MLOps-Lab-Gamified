@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:55:27.659386+00:00",
+  "generated_at": "2026-12-29T12:02:50.910637+00:00",
   "points_config": {
     "exercises": {
       "ex01": {
@@ -124,7 +124,7 @@
           "message": "No grader for ex10 yet"
         }
       },
-      "last_updated": "2026-12-29T03:55:26.115809+00:00",
+      "last_updated": "2026-12-29T12:02:49.298412+00:00",
       "status": "ok",
       "total_xp": 10,
       "breakdown": [
@@ -260,7 +260,7 @@
           "message": "No grader for ex10 yet"
         }
       },
-      "last_updated": "2026-12-29T03:55:26.008972+00:00",
+      "last_updated": "2026-12-29T12:02:49.079123+00:00",
       "status": "ok",
       "total_xp": 10,
       "breakdown": [
@@ -396,7 +396,7 @@
           "message": "No grader for ex10 yet"
         }
       },
-      "last_updated": "2026-12-29T03:55:26.155304+00:00",
+      "last_updated": "2026-12-29T12:02:49.244722+00:00",
       "status": "ok",
       "total_xp": 10,
       "breakdown": [
@@ -532,7 +532,7 @@
           "message": "No grader for ex10 yet"
         }
       },
-      "last_updated": "2026-12-29T03:55:27.644911+00:00",
+      "last_updated": "2026-12-29T12:02:50.779255+00:00",
       "status": "ok",
       "total_xp": 10,
       "breakdown": [
@@ -668,7 +668,7 @@
           "message": "No grader for ex10 yet"
         }
       },
-      "last_updated": "2026-12-29T03:55:26.213918+00:00",
+      "last_updated": "2026-12-29T12:02:49.499096+00:00",
       "status": "ok",
       "total_xp": 10,
       "breakdown": [
@@ -804,7 +804,7 @@
           "message": "No grader for ex10 yet"
         }
       },
-      "last_updated": "2026-12-29T03:55:27.658531+00:00",
+      "last_updated": "2026-12-29T12:02:50.909871+00:00",
       "status": "ok",
       "total_xp": 10,
       "breakdown": [
@@ -940,7 +940,7 @@
           "message": "No grader for ex10 yet"
         }
       },
-      "last_updated": "2026-12-29T03:55:27.461151+00:00",
+      "last_updated": "2026-12-29T12:02:50.876181+00:00",
       "status": "ok",
       "total_xp": 10,
       "breakdown": [
@@ -1076,7 +1076,7 @@
           "message": "No grader for ex10 yet"
         }
       },
-      "last_updated": "2026-12-29T03:55:25.791135+00:00",
+      "last_updated": "2026-12-29T12:02:49.318090+00:00",
       "status": "ok",
       "total_xp": 10,
       "breakdown": [
@@ -1212,7 +1212,7 @@
           "message": "No grader for ex10 yet"
         }
       },
-      "last_updated": "2026-12-29T03:55:25.651974+00:00",
+      "last_updated": "2026-12-29T12:02:49.580238+00:00",
       "status": "ok",
       "total_xp": 10,
       "breakdown": [
@@ -1348,7 +1348,7 @@
           "message": "No grader for ex10 yet"
         }
       },
-      "last_updated": "2026-12-29T03:55:25.365459+00:00",
+      "last_updated": "2026-12-29T12:02:49.301414+00:00",
       "status": "ok",
       "total_xp": 10,
       "breakdown": [
@@ -1484,7 +1484,7 @@
           "message": "No grader for ex10 yet"
         }
       },
-      "last_updated": "2026-12-29T03:55:26.086794+00:00",
+      "last_updated": "2026-12-29T12:02:49.278116+00:00",
       "status": "ok",
       "total_xp": 10,
       "breakdown": [
@@ -1620,7 +1620,7 @@
           "message": "No grader for ex10 yet"
         }
       },
-      "last_updated": "2026-12-29T03:55:25.463455+00:00",
+      "last_updated": "2026-12-29T12:02:49.483153+00:00",
       "status": "ok",
       "total_xp": 10,
       "breakdown": [
@@ -1756,7 +1756,7 @@
           "message": "No grader for ex10 yet"
         }
       },
-      "last_updated": "2026-12-29T03:55:25.096185+00:00",
+      "last_updated": "2026-12-29T12:02:49.472806+00:00",
       "status": "ok",
       "total_xp": 10,
       "breakdown": [
@@ -1849,7 +1849,7 @@
       "total_xp": 0,
       "exercises": {},
       "status": "no_fork",
-      "last_updated": "2026-12-29T03:55:25.554273+00:00",
+      "last_updated": "2026-12-29T12:02:49.367309+00:00",
       "breakdown": [],
       "rank": 14
     },
@@ -1858,7 +1858,7 @@
       "total_xp": 0,
       "exercises": {},
       "status": "no_fork",
-      "last_updated": "2026-12-29T03:55:25.317294+00:00",
+      "last_updated": "2026-12-29T12:02:49.292098+00:00",
       "breakdown": [],
       "rank": 15
     },
@@ -1867,7 +1867,7 @@
       "total_xp": 0,
       "exercises": {},
       "status": "no_fork",
-      "last_updated": "2026-12-29T03:55:25.868303+00:00",
+      "last_updated": "2026-12-29T12:02:49.450936+00:00",
       "breakdown": [],
       "rank": 16
     },
@@ -1876,7 +1876,7 @@
       "total_xp": 0,
       "exercises": {},
       "status": "no_fork",
-      "last_updated": "2026-12-29T03:55:25.748428+00:00",
+      "last_updated": "2026-12-29T12:02:49.400612+00:00",
       "breakdown": [],
       "rank": 17
     },
@@ -1885,7 +1885,7 @@
       "total_xp": 0,
       "exercises": {},
       "status": "no_fork",
-      "last_updated": "2026-12-29T03:55:25.641406+00:00",
+      "last_updated": "2026-12-29T12:02:49.414914+00:00",
       "breakdown": [],
       "rank": 18
     }
